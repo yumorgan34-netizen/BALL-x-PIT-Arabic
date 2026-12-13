@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.3**](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.4**](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -25,7 +25,7 @@
 | **اللعبة** | BALL x PIT — بول × بيت |
 | **المعرّف على Steam** | [2062430](https://store.steampowered.com/app/2062430) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.3 — 2026-12-12 |
+| **الإصدار** | v1.4 — 2026-12-13 |
 | **حجم الملف** | 53.6 م.ب |
 | **صيغة التوزيع** | مثبّت واحد `BallPitArabicPatch.exe` |
 
@@ -92,6 +92,10 @@
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.4 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
 
 ### v1.3 — 2026-12-12
 
